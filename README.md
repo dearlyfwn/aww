@@ -12,7 +12,7 @@
 
 <br>
 
-<sub>block @cedarDogg theyre mean and and umm mean very mean
+<sub>block [cedarDogg ](https://github.com/cedarDogg) theyre mean and and umm mean very mean
 
 <br>
 
